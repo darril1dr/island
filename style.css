@@ -1,0 +1,277 @@
+:root{
+    --dark: #000000;
+    --gray: #696871;
+    --green: #92E20B; 
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: "inter", sans-serif;
+}
+
+.header{
+   
+    padding-block: 55px;
+    padding-inline: 60px;
+    
+
+
+   
+  
+}
+
+.header_conteiner, .hero_conteiner, .companies_container , .hero_images-container, .hero_overlay-text{
+    max-width: 1069px;
+      margin-inline: 150px;
+
+}
+.header_nav {
+    display: flex;
+    justify-content:space-between ;
+    align-items: center;
+   
+}
+.header_list{
+    display: flex;
+    gap: 37px;
+    flex-grow: 1;
+     margin-left: 500px;
+     margin-right: auto;
+}
+
+.header_contact-list {
+display: flex;
+    gap: 37px;
+    flex-grow: 1;
+     margin-left: 500px;
+     margin-right: auto;
+     white-space: nowrap;
+     
+}
+
+.header_contact {
+    margin-left: auto;
+}
+
+
+ul{ 
+    list-style: none;
+
+}
+
+.header_list-link , .header_contact-list , .contact-arrow, .hero_overlay-text {
+font-weight: 300;
+font-size: 15px;
+color: var(--gray);
+transition: color o.3s;
+}
+
+.header_list-link.activet   {
+color: var(--gray);
+}
+
+.header_list-link:hover, .header_contact-list:hover
+  {
+    color: var(--dark);
+}
+.header_list-link.active {
+    color: var(--dark);
+
+}
+a { 
+    text-decoration: none ;
+}
+.header_contact {
+    display: flex; 
+    align-items: center; 
+    gap: 20px; 
+    margin-left: auto; 
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.contact-arrow {
+    width: 30px; 
+    height: auto;
+    
+    
+}
+.header_contact:hover .contact-arrow {
+    transform: translateX(5px); 
+    transition: transform 0.3s;
+}
+
+
+.hero_conteiner {
+    display: flex;
+    position: relative;
+    max-width: 484px; 
+    margin: 0 auto;    
+    padding: 200px;
+    left: -400px;
+    
+}
+
+.hero_content{
+    display: flex;
+    max-width: 484px;
+    padding: 93;
+    
+}
+
+.hero_images {
+    display: flex;
+    position:absolute;
+    top: 212px;
+
+    left: 810px;
+    
+}
+
+.hero_title {
+    display: flex;
+    font-weight: 400;
+    margin-left: 200px;
+    margin-top: 260px;
+    font-size: 100px;
+    line-height: 100px;
+    color: var(--green)
+    
+    
+}
+
+/* /* 
+.hero_list {
+    display: flex;
+    gap: 103px; */
+   
+
+
+
+.hero_list-item{ 
+    display: flex;
+    white-space: pre;
+font-weight: 300;
+font-size: 15px;
+margin-top: 90px;
+ margin-left: 200px;
+color: var(--dark);
+ 
+}
+.images_japan-logo{
+    display: flex;
+    margin-top: -350px;
+ margin-left: 360px;
+}
+.hero_overlay-text {
+    display: flex;
+    position: absolute;
+    font-size: 15px;
+    line-height: 1.2;
+    color: #000000;
+}
+
+.hero_overlay-text1 {
+    display: flex;
+    margin-left: 1160px;   
+    margin-top: -283px; 
+    width: 20%;
+    gap: 37px;
+    white-space: nowrap;
+}
+
+.hero_overlay-text2 {
+    display: flex;
+    white-space: nowrap;
+   margin-left: 568px;
+margin-top: 120px; 
+    gap: 37px;
+    
+}
+
+.companies_title{
+    display: flex;
+     white-space: pre;
+    font-family: "inter", sans-serif;
+    
+    font-weight: 70;
+    font-size: 96px;
+    color: var(--dark);
+         
+} 
+
+    .companies_title {
+        display: flex;
+    white-space: pre;
+    gap: 37px;
+ padding-block: 490px;
+     margin-left: 1090px;
+     margin-top: -85px;
+    
+}
+
+.companies_desc-1 {
+    display: flex;
+     white-space: pre;
+     /* padding-block: 20px; */
+     font-weight: 300;
+    margin-left: 1210px;
+margin-top:-650px ; 
+}
+* 
+    .companies_company {
+        display: flex;      
+ margin-left: 880px;
+ font-weight: 300;
+margin-top: -115px; 
+
+    }
+
+.companies_desc-1{
+    display:flex;
+    margin-top: -600px
+} 
+ 
+  .companies_list-1 {
+    display: flex;
+    margin-top: -230px;
+    margin-left:1050px; 
+
+  }
+
+  .portfolio {
+    padding: 60px; /* Отступ от краев экрана */
+    font-weight: 300;
+    display: flex;
+    flex-direction: column;
+    gap: 33px; /* Расстояние между картинками и текстом */
+}
+.portfolio_grid {
+    display: flex;
+}
+
+.portfolio_content {
+    max-width: 600px; /* Ограничиваем ширину текста, чтобы он не растягивался на весь экран */
+    margin-left: 0;   /* Выравнивание по левому краю */
+}
+
+.portfolio_title {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.portfolio_text {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    white-space: pre;
+    color: #000000;
+}
+
+.decor_end{
+    display: flex;
+    margin-top:250px ;
+    justify-content: center;
+}
